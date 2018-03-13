@@ -1,5 +1,4 @@
-<h1>Welcome to the KostasWash wiki!</h1>
-<h2>How to build</h2>
+<h1>How to build</h1>
 This software compiles with WinAVR.<br/>
 Use the following "makefile" arguments:<br/>
 <code>makefile clean</code><br/>

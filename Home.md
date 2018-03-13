@@ -1,4 +1,4 @@
-<h1>How to build</h1>
+<h1>Build Instructions</h1>
 This software compiles with WinAVR.<br/>
 Use the following "makefile" arguments:<br/>
 <code>makefile clean</code><br/>

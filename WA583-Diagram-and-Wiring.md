@@ -1,4 +1,4 @@
 <h1>WA583 Diagram</h1>
-<img src="https://github.com/emaschas/KostasWash/blob/matrix/WA583%20Diagram.png?raw=true"\>
+<img src="https://github.com/emaschas/KostasWash/blob/matrix/WA583%20Diagram%20EN.png?raw=true"\>
 <h1>WA583 Wiring</h1>
 <img src="https://github.com/emaschas/KostasWash/blob/matrix/WA583%20Wiring.png?raw=true"\>

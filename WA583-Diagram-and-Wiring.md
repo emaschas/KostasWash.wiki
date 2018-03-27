@@ -3,4 +3,4 @@
 <h1>WA583 Wiring</h1>
 <img src="https://github.com/emaschas/KostasWash/raw/matrix/Documentation/WA583%20Wiring%20EN.png"/>
 <h1>CROUZET 6561 programmer sequence</h1>
-<img src="https://github.com/emaschas/KostasWash/raw/matrix/Documentation/CROUZET%206561%20Sequences.pdf"/>
+<img src="https://github.com/emaschas/KostasWash/raw/matrix/Documentation/CROUZET%206561%20Sequences.png"/>
